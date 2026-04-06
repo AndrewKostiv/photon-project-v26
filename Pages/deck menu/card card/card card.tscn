@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3 uid="uid://dfcrket87oo2u"]
+
+[ext_resource type="Script" uid="uid://davlqbafemumk" path="res://Pages/deck menu/card card/card_card.gd" id="1_mk3t8"]
+
+[node name="CardCard" type="Control"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 3
+anchor_right = 1.0
+anchor_bottom = 0.154
+offset_bottom = 0.207993
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_mk3t8")
+metadata/_edit_use_anchors_ = true
+
+[node name="Title" type="LineEdit" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_vertical = 2
+size_flags_horizontal = 3
+metadata/_edit_use_anchors_ = true

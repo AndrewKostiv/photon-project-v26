@@ -1,0 +1,94 @@
+[gd_scene load_steps=2 format=3 uid="uid://qatrc4w2bmox"]
+
+[ext_resource type="Script" uid="uid://d1bec78g8loan" path="res://Pages/decks menu/decks_menu.gd" id="1_vs7sn"]
+
+[node name="Decks Menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vs7sn")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 0.204753
+offset_bottom = 0.320007
+grow_horizontal = 2
+text = "Decks"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.205247
+anchor_right = 1.0
+anchor_bottom = 0.780864
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+metadata/_edit_use_anchors_ = true
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="DecksBox" type="FlowContainer" parent="MarginContainer/ScrollContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 1
+anchor_top = 0.781346
+anchor_right = 1.00038
+anchor_bottom = 0.999765
+offset_top = -0.312001
+offset_right = -0.432007
+offset_bottom = 0.151993
+metadata/_edit_use_anchors_ = true
+
+[node name="LineEdit" type="LineEdit" parent="Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.750868
+anchor_bottom = 1.0
+offset_bottom = 3.05176e-05
+grow_horizontal = 2
+grow_vertical = 2
+placeholder_text = "Deck Name"
+alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="AddDeck" type="Button" parent="Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.751181
+anchor_right = 1.0
+anchor_bottom = 1.00017
+offset_left = -0.360107
+offset_bottom = -0.0239563
+grow_horizontal = 0
+text = "Add Deck"
+metadata/_edit_use_anchors_ = true
+
+[connection signal="pressed" from="Control/AddDeck" to="." method="_on_add_deck_pressed"]

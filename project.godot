@@ -11,5 +11,19 @@ config_version=5
 [application]
 
 config/name="Photon Project v26"
+run/main_scene="uid://qatrc4w2bmox"
 config/features=PackedStringArray("4.4", "Forward Plus", "Redot")
+run/max_fps=30
 config/icon="res://icon.svg"
+
+[autoload]
+
+Data="*res://Data/Data.gd"
+SceneManager="*res://Data/SceneManager.gd"
+
+[file_customization]
+
+folder_colors={
+"res://Pages/deck menu/": "blue",
+"res://Pages/decks menu/": "green"
+}
